@@ -1,6 +1,6 @@
 # Professional Teamwork and Collaboration Code of Conduct
 
-Like the technical community as a whole, our team and community is
+Like the technical community as a whole, our team and community are
 made up of a mixture of professionals and volunteers from all over the
 world, working on every aspect of the mission, including mentorship,
 teaching, and connecting people.
@@ -8,7 +8,7 @@ teaching, and connecting people.
 Unless you have been restricted by law or have a serious criminal history, 
 anyone is allowed to contribute, no matter who you are --- black or white, 
 bond or free, male or female, minor or adult, straight or gay, furry or fairy, 
-atheist or hard-core religios, far-left or far-right, high up or down low,
+atheist or hard-core religious, far-left or far-right, high up or down low,
 Conan or McKay, a comic character, a small furry creature from Alpha Centauri, 
 or just a boring average person.
 
@@ -57,7 +57,7 @@ within our community:
 - Inappropriate photography or recording.
 - Deliberate intimidation, stalking, or following (online or in person).
 - Unwelcome sexual attention. This includes sexualized comments or jokes,
-  inappropriate touching or groping, and unwelcomed sexual advances.
+  inappropriate touching or groping, and unwelcome sexual advances.
 - Sustained disruption of community events, including talks and
   presentations.
 - Enforcing your political, religious, or other ethical opinions or views on
@@ -106,9 +106,9 @@ instruct us otherwise.
 We expect all community participants (contributors, paid or otherwise,
 sponsors, and other guests) to abide by this Code of Conduct in all
 community venues, online and in-person, as well as in all private
-communications pertaining to community business.
+communications regarding community business.
 
-This Code of Conduct and its related procedures also applies to unacceptable
+This Code of Conduct and its related procedures also apply to unacceptable
 behavior occurring outside the scope of community activities when such
 behavior has the potential to adversely affect the safety and well-being of
 community members.
@@ -127,11 +127,11 @@ license.
   see someone being mean or rude, point out that their tone is inappropriate,
   and ask them to communicate their perspective in a respectful way in the
   future. If you don’t feel comfortable doing so yourself, feel free to ask a
-  member of Zulip's core team to take care of the situation.
+  member of our core team to take care of the situation.
 
 - Try to assume the best intentions from others (given the range of
   possibilities presented by their visible behavior), and stick with a friendly
-  and positive tone even when someone’s behavior is poor or disrespectful.
+  and positive tone, even when someone’s behavior is poor or disrespectful.
   Everyone has bad days and stressful situations that can result in them
   behaving not their best, and while we should be firm about our community
   rules, we should also enforce them with kindness.
